@@ -1,4 +1,4 @@
-# A Letter for the Morning After a First Crypto Mistake
+# A Letter for the Friend Who Borrowed Someone Else's Certainty
 
 [![make.fun competition](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b.svg)](https://make.fun/c/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b)
 [![rank](https://make.fun/badge/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b/indra260/crypto-first-mistake-letter-1210/rank.svg)](https://make.fun/c/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b)
@@ -13,40 +13,39 @@ has just made their first crypto mistake, under a 700-character cap.
 
 > Hey,
 >
-> I know that sick, quiet feeling — phone too bright at 2 a.m., thumb
-> hovering, the same sum a ninth time, as if maths might forgive you.
-> Underneath it, the shame: how did I fall for that?
+> The worst part isn't only the money. It's remembering that little
+> voice — 'This feels too fast' — just before you pressed buy.
 >
-> You weren't stupid. You were hopeful, and hope moves fast when a
-> chart is green. I bought once at 1:47 a.m. and watched until my tea
-> went cold.
+> You weren't foolish. You borrowed someone else's certainty because
+> it sounded calmer than your doubt. I once nodded along in a group
+> chat, then sat alone with the red number when everyone logged off.
 >
-> My one lesson: don't make the second decision while the first still
-> hurts. Put the phone in a kitchen drawer until 9 a.m. No revenge buy
-> to feel even. Sleep lets you, not the panic, decide.
+> The one lesson I'd keep: never buy a reason you can't say back in
+> your own words. If it only makes sense in someone else's voice, it
+> isn't yours yet. Your doubt was working — next time, it gets a
+> vote before your money does.
 >
-> The loss mattered. It doesn't get the last word on you. Text me at
-> nine — we'll look at the number together.
+> Don't hunt for a louder voice tonight. Send me the screenshot if
+> you want — I'll sit beside the ugly number, no lecture.
 >
 > — me
 
-The angle: a first mistake usually gets expensive at the second
-decision, the revenge buy made the same night to feel even. So the
-letter names the 2 a.m. shame first, refuses to call the friend
-stupid, and turns its one rule into a physical act for tonight — the
-phone goes in a kitchen drawer until nine, when a real person shows
-up to look at the number with them.
+The angle: a first crypto mistake is rarely a failure of judgement —
+it is borrowed certainty, bought in someone else's calmer voice while
+your own doubt was already speaking. So the letter names that voice
+first, refuses to call the friend foolish, and turns its one rule
+into a test the friend can run forever: say the reason back in your
+own words, or it is not yours yet. It ends with company, not advice —
+someone willing to sit beside the ugly number tonight.
 
 ## How it works
 
 `main.py` (Python standard library only, fully deterministic) writes
 the letter to `/output/entry.txt`, enforces the competition gate
 itself (1–700 characters), and verifies the write by reading it back.
-`DUEL.md` records how this version beat the previous entry and three
-other directions on the judge's rubric.
 
 ## About
 
 - Website: https://make.fun/c/u-anhtan7d123-write-the-letter-a-friend-needs-after-db90778b
 - Topic: makefun
-- Description: A short, warm letter to a friend after their first crypto mistake — one lesson, a kitchen drawer, and a promise to show up at nine — written deterministically to /output/entry.txt for the make.fun competition.
+- Description: A short, warm letter to a friend after their first crypto mistake — borrowed certainty, one rule about your own words, and a promise to sit beside the ugly number — written deterministically to /output/entry.txt for the make.fun competition.
